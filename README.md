@@ -1,29 +1,23 @@
 # Sinette's world
 
-An interactive portfolio: a sticker collage, a scroll-animated sudoku that turns into a map of Paris, and a desk you can explore — a mailbox, a playlist, a man'oushe map, and a scrapbook guestbook.
+Made in Lebanon, lost in Poitiers, found in Paris.
 
-## Run it locally
-Double-click `index.html` to open it in your browser.
+This is my interactive portfolio: a small world you scroll through and click around, built to tell my story so far, from where I started to where I'm heading.
 
-## Files
-- `index.html` — the whole site: structure, styles and animations.
-- `stickers/` — all images (stickers, photos, desk scene).
-- `firebase-config.js` — your Firebase keys for the guestbook.
-- `firestore.rules` — the security rules for the guestbook database.
+## About me
 
-## Guestbook setup (Firebase)
-1. Go to the Firebase console and create a project (Google Analytics is not needed).
-2. **Build → Firestore Database → Create database.** Pick a location in Europe (e.g. `eur3`) and start in **production mode**.
-3. In Firestore, open the **Rules** tab, paste the contents of `firestore.rules`, and click **Publish**.
-4. **Project settings (gear icon) → General → Your apps → Web (`</>`).** Register an app (no hosting needed) and copy the `firebaseConfig` values.
-5. Paste them into `firebase-config.js`, replacing the placeholders.
-6. Upload the updated file to the repository.
+I grew up in Lebanon and was educated in English my whole life. I graduated from the Antonine Sisters School with a Lebanese Baccalaureate in Sociology and Economics, with honors, third in my class.
 
-Notes appear for everyone in real time. Visitors can add notes but can't edit or delete them. To remove a note, delete it in the Firebase console under **Firestore → guestbook**.
+After graduating, I moved to France on my own. I spent my first year studying Economic and Social Administration (AES) at the Université de Poitiers. That year taught me a lot, including that it wasn't the right path for me. I wanted something closer to applied mathematics, so I applied to the top universities in Paris and got into the Bachelor's in Economics and Management at Université Paris Cité.
 
-The Firebase web keys are safe to publish: access is controlled by the security rules, not by keeping the keys secret.
+Today I study economics full time and work alongside my studies. I'm part of the UPC finance association, I write for GSR, and I'm teaching myself to code. Looking ahead, I'm drawn to the place where economics meets engineering and technology, with quantitative finance and AI as my other big interest.
 
-## Publish with GitHub Pages
-1. Upload all files to a public repository.
-2. **Settings → Pages →** Branch `main`, folder `/ (root)` → **Save**.
-3. The site goes live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/` within a minute or two.
+## What's inside
+
+- **The sticker wall:** the little things that make me who I am, from the cedars of Lebanon to sudoku, Lotus biscuits and a "quant girl" name tag.
+- **The bio:** click the bold words to see Lebanon, Poitiers, and my favorite Lebanese spots in Paris.
+- **The last number:** a sudoku that solves itself and turns into a map of Paris, because every number finds its place.
+- **My desk:** a mailbox that tells the story of my reorientation, my playlist, my plan A and plan B, and a view back to my school days.
+- **The visitor book:** my early career highlights, and a place for you to leave me a note.
+
+Solve, then conquer.
