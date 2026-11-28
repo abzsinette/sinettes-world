@@ -1,21 +1,29 @@
 # Sinette's world
 
-Mon portfolio interactif pour le MOA (Université Paris Cité).
+An interactive portfolio: a sticker collage, a scroll-animated sudoku that turns into a map of Paris, and a desk you can explore — a mailbox, a playlist, a man'oushe map, and a scrapbook guestbook.
 
-## Voir le site sur ton ordinateur
-Double-clique sur `index.html` : il s'ouvre dans ton navigateur.
+## Run it locally
+Double-click `index.html` to open it in your browser.
 
-## Le mettre en ligne gratuitement (GitHub Pages)
-1. Va sur github.com et crée un nouveau dépôt (repository) public, par exemple `sinettes-world`.
-2. Clique sur **Add file → Upload files** et glisse `index.html` et le dossier `stickers`.
-3. Clique sur **Commit changes**.
-4. Va dans **Settings → Pages**. Sous **Branch**, choisis `main` et `/ (root)`, puis **Save**.
-5. Après une ou deux minutes, ton site est en ligne à l'adresse `https://TON-PSEUDO.github.io/sinettes-world/`.
+## Files
+- `index.html` — the whole site: structure, styles and animations.
+- `stickers/` — all images (stickers, photos, desk scene).
+- `firebase-config.js` — your Firebase keys for the guestbook.
+- `firestore.rules` — the security rules for the guestbook database.
 
-## Les fichiers
-- `index.html` : tout le site (structure, style et animations).
-- `stickers/` : toutes les images (stickers, photos, bureau).
+## Guestbook setup (Firebase)
+1. Go to the Firebase console and create a project (Google Analytics is not needed).
+2. **Build → Firestore Database → Create database.** Pick a location in Europe (e.g. `eur3`) and start in **production mode**.
+3. In Firestore, open the **Rules** tab, paste the contents of `firestore.rules`, and click **Publish**.
+4. **Project settings (gear icon) → General → Your apps → Web (`</>`).** Register an app (no hosting needed) and copy the `firebaseConfig` values.
+5. Paste them into `firebase-config.js`, replacing the placeholders.
+6. Upload the updated file to the repository.
 
-## À savoir
-- Le **livre d'or** fonctionne seulement dans la version publiée sur Claude. Sur GitHub Pages, il faudra le relier à un service comme Firebase ou Formspree.
-- Les **chansons** ouvrent Spotify pour l'instant. Une fois le site en ligne, on pourra ajouter le lecteur Spotify directement dans la page.
+Notes appear for everyone in real time. Visitors can add notes but can't edit or delete them. To remove a note, delete it in the Firebase console under **Firestore → guestbook**.
+
+The Firebase web keys are safe to publish: access is controlled by the security rules, not by keeping the keys secret.
+
+## Publish with GitHub Pages
+1. Upload all files to a public repository.
+2. **Settings → Pages →** Branch `main`, folder `/ (root)` → **Save**.
+3. The site goes live at `https://YOUR-USERNAME.github.io/REPOSITORY-NAME/` within a minute or two.
